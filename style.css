@@ -1,0 +1,43 @@
+body {
+    background: #f7f3fb;
+    color: #33263d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contenido {
+    min-height: calc(100vh - 115px);
+    padding: 30px;
+}
+.hero {
+    background: linear-gradient(135deg, #673ab7, #9c27b0);
+    color: white;
+    border-radius: 18px;
+    padding: 45px 30px;
+    margin-bottom: 25px;
+}
+.tarjeta {
+    border-radius: 16px;
+    transition: .2s;
+}
+.tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0,0,0,.12);
+}
+.tabla {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.formulario {
+    max-width: 700px;
+    margin: auto;
+}
+.paginacion a {
+    margin: 3px;
+}
+footer {
+    margin-top: 20px;
+}
+@media(max-width:600px) {
+    .contenido { padding: 15px; }
+    .w3-bar-item { float: none !important; display:block; text-align:center; }
+}
